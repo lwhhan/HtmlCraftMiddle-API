@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.htmlcraft.api",
+    "module": "htmlcraftapi",
+    "version": "2.0.0+1.21.1fabric",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "htmlcraftapi-2.0.0+1.21.1fabric.jar",
+          "url": "htmlcraftapi-2.0.0+1.21.1fabric.jar",
+          "size": 191728,
+          "sha512": "d366e00f7c03bfd7f3bbefd925ef6d7af5d2add85ef4cdac8687c5e722789c4ec02b469e211e63a1f0e0c2201a11213ceb542af6fb33935faa8a0d9b922cce7a",
+          "sha256": "9df7eef47dfbd5f6b5802d63c28dc42c6a59342516a40772dad111306ed3f110",
+          "sha1": "801bbbec45fc54df861b88cadf2c9c48e72fe417",
+          "md5": "7dbf708bf26455e4200ed12ff66269e3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.19+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "htmlcraftapi-2.0.0+1.21.1fabric.jar",
+          "url": "htmlcraftapi-2.0.0+1.21.1fabric.jar",
+          "size": 191728,
+          "sha512": "d366e00f7c03bfd7f3bbefd925ef6d7af5d2add85ef4cdac8687c5e722789c4ec02b469e211e63a1f0e0c2201a11213ceb542af6fb33935faa8a0d9b922cce7a",
+          "sha256": "9df7eef47dfbd5f6b5802d63c28dc42c6a59342516a40772dad111306ed3f110",
+          "sha1": "801bbbec45fc54df861b88cadf2c9c48e72fe417",
+          "md5": "7dbf708bf26455e4200ed12ff66269e3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "htmlcraftapi-2.0.0+1.21.1fabric-sources.jar",
+          "url": "htmlcraftapi-2.0.0+1.21.1fabric-sources.jar",
+          "size": 119222,
+          "sha512": "fa568876ccc863b90ada3f5ce5f2e7d32a25e914c63c92cdb0a8da5fb33617a9edc7f1e8c513fe32d1bd9ffd0168e24d050ca36fb96f53df1feb6ffb470d802d",
+          "sha256": "9f0c7aee04ec565591ccce25241b7689bf4747f5024a38b1bb56aa78c36ab008",
+          "sha1": "06f5a3bc572fd8b1f14f2c31ca737f5c44d8f7ff",
+          "md5": "35f98a705a2b0bda8b2f1e0e3c728460"
+        }
+      ]
+    }
+  ]
+}

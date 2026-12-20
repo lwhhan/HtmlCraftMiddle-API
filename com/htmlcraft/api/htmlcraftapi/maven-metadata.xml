@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>com.htmlcraft.api</groupId>
+  <artifactId>htmlcraftapi</artifactId>
+  <versioning>
+    <latest>2.0.0+1.21.1fabric</latest>
+    <release>2.0.0+1.21.1fabric</release>
+    <versions>
+      <version>2.0.0+1.21.1fabric</version>
+    </versions>
+    <lastUpdated>20261220105453</lastUpdated>
+  </versioning>
+</metadata>
