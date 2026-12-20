@@ -1,0 +1,52 @@
+# === IDE ===
+eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+out
+*.ipr
+*.iws
+*.iml
+.idea
+.vscode
+
+# === Gradle ===
+build
+.gradle
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# === Minecraft 运行目录 ===
+run
+run-data
+
+# === 临时目录 ===
+temp/
+sources/
+backup/
+docs/
+build-logs/
+
+# === 本地依赖 jar ===
+fabric/1.21.1/libs/*
+
+# === 操作系统生成文件 ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# === 日志文件 ===
+*.log
+
+# === 编译产物 ===
+*.class
+
+# === 本地 Maven 仓库 ===
+mcmodsrepo/
+maven-repo/

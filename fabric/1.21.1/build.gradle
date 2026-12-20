@@ -1,0 +1,117 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'maven-publish'
+}
+
+repositories {
+	// Add repositories to retrieve artifacts from in here.
+	// You should only use this when depending on other mods because
+	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
+	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
+	// for more information about repositories.
+}
+
+sourceSets {
+	main {
+		java.srcDirs += "../../common/1.21.1/src/main/java"
+	}
+}
+
+dependencies {
+	// To change the versions see the gradle.properties file
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Fabric API. This is technically optional, but you probably want it anyway.
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
+	// if it is present.
+	// If you remove this line, sources will not be generated.
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+base {
+	archivesName = 'HtmlCraftMiddle API'
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("../../LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+// configure the maven publication
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+			artifactId = "htmlcraftapi"
+		}
+	}
+
+	repositories {
+		mavenLocal()
+// Optional: publish into a public static repository (GitHub Pages / any folder) so
+		// consumers can resolve the artifacts without any token.
+		def publicRepoDir = providers.environmentVariable('HCP_PUBLIC_REPO')
+		if (publicRepoDir.present) {
+			maven {
+				name = 'publicRepo'
+				url = uri(publicRepoDir.get())
+			}
+		}
+		// GitHub Packages：凭据用本项目专属键 hcp.gpr.user / hcp.gpr.key
+		// （与全局 gpr.* 分开，避免和本机其他模组互相覆盖），
+		// 也可用环境变量 GITHUB_ACTOR/GITHUB_TOKEN（CI 的 GITHUB_TOKEN 即可）
+		def gprUser = providers.gradleProperty('hcp.gpr.user')
+				.orElse(providers.environmentVariable('GITHUB_ACTOR'))
+		def gprKey = providers.gradleProperty('hcp.gpr.key')
+				.orElse(providers.environmentVariable('GITHUB_TOKEN'))
+		if (gprUser.isPresent() && gprKey.isPresent()) {
+			maven {
+				name = 'GitHubPackages'
+				url = 'https://maven.pkg.github.com/lwhhan/HtmlCraftMiddle-API'
+				credentials {
+					username = gprUser.get()
+					password = gprKey.get()
+				}
+			}
+		}
+		// 可选远端仓库：-PmavenRepoUrl=https://... [-PmavenRepoUser=... -PmavenRepoPassword=...]
+		def repoUrl = providers.gradleProperty("mavenRepoUrl")
+		if (repoUrl.isPresent()) {
+			maven {
+				name = "remote"
+				url = repoUrl.get()
+				credentials {
+					username = providers.gradleProperty("mavenRepoUser").getOrNull()
+					password = providers.gradleProperty("mavenRepoPassword").getOrNull()
+				}
+			}
+		}
+	}
+}

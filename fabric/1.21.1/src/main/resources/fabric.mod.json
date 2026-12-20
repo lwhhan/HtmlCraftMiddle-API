@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "htmlcraftapi",
+	"version": "${version}",
+	"name": "HtmlCraftMiddle API",
+	"description": "HTML/CSS 渲染 API，为 Minecraft 模组提供 HTML+CSS 的 GUI 渲染能力",
+	"authors": [
+		"Yifei",
+		"lwhhan"
+	],
+	"contact": {
+		"homepage": "https://github.com/lwhhan",
+		"sources": "https://github.com/lwhhan/HtmlCraftMiddle-API"
+	},
+	"license": "LGPL-2.1",
+	"icon": "assets/htmlcraftapi/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.htmlcraft.api.HtmlCraftAPI"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
