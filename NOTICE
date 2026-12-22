@@ -1,7 +1,10 @@
 HtmlCraftMiddle API
 Copyright (c) 2026 lwhhan
 
-This project is a port of HtmlCraft API to Fabric 1.21.1.
+This project is an UNOFFICIAL port of HtmlCraft API to Fabric 1.21.1, not a
+release by the original author. Porting permission was granted by the
+original author (Yifei). If the official project later supports Minecraft
+1.21.1, please prefer the official version.
 Original HtmlCraft API: Copyright (c) Yifei
 https://github.com/19136644525lxy/HtmlCraft-API
 

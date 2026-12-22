@@ -2,6 +2,14 @@
 
 > HTML/CSS GUI Rendering Engine for Minecraft 1.21.1 Fabric
 
+> [!IMPORTANT]
+> **Unofficial Port**: This repository is an **unofficial port** of [HtmlCraft API](https://github.com/19136644525lxy/HtmlCraft-API) to Minecraft 1.21.1 Fabric, maintained by lwhhan. It is not a release by the original author.
+>
+> - Official repository: https://github.com/19136644525lxy/HtmlCraft-API
+> - Porting permission: granted by the original author Yifei ("可以的，不过分发时要表明是非官方移植，后续我会把版本往下移的，移植说明和授权放在 readme 开头，就这样。" — i.e. the port is allowed as long as it is clearly marked as an unofficial port; the original author may later lower the supported version to cover this version as well).
+> - The original author may later lower the officially supported Minecraft version; once an official 1.21.1 build is available, please prefer the official version.
+> - Licensed under LGPL-2.1; see "License" at the end.
+
 ## Introduction
 
 **HtmlCraftMiddle API** is a lightweight HTML/CSS rendering engine that brings web frontend technologies into Minecraft GUI development. Instead of learning the complex Minecraft GUI API (`GuiGraphics`, `Widget`, `AbstractContainerScreen`, etc.), developers can build beautiful game interfaces by simply writing HTML + CSS.
