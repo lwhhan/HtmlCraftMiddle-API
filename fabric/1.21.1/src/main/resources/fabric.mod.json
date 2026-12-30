@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "htmlcraftapi",
+	"id": "htmlcraftmiddleapi",
 	"version": "${version}",
 	"name": "HtmlCraftMiddle API",
 	"description": "HtmlCraft API 的非官方 1.21.1 Fabric 移植版（Unofficial port）。HTML/CSS 渲染 API，为 Minecraft 模组提供 HTML+CSS 的 GUI 渲染能力",
@@ -13,7 +13,7 @@
 		"sources": "https://github.com/lwhhan/HtmlCraftMiddle-API"
 	},
 	"license": "LGPL-2.1",
-	"icon": "assets/htmlcraftapi/icon.png",
+	"icon": "assets/htmlcraftmiddleapi/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [

@@ -65,7 +65,7 @@
 
 ```gradle
 dependencies {
-    modImplementation 'com.htmlcraft.api:htmlcraftapi:2.0.0+1.21.1fabric'
+    modImplementation 'com.htmlcraft.api:htmlcraftmiddleapi:2.0.0+1.21.1fabric'
 }
 ```
 

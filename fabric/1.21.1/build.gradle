@@ -69,7 +69,7 @@ publishing {
 	publications {
 		create("mavenJava", MavenPublication) {
 			from components.java
-			artifactId = "htmlcraftapi"
+			artifactId = "htmlcraftmiddleapi"
 		}
 	}
 

@@ -20,7 +20,7 @@ import org.slf4j.LoggerFactory;
  * 与 Forge 的 @Mod 注解 + FMLJavaModLoadingContext 等价。
  */
 public class HtmlCraftAPI implements ModInitializer {
-    public static final String MOD_ID = "htmlcraftapi";
+    public static final String MOD_ID = "htmlcraftmiddleapi";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     @Override
